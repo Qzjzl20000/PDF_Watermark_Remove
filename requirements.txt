@@ -1,0 +1,12 @@
+# PDF 水印去除工具依赖
+
+# 核心依赖
+PyPDF2>=3.0.0
+PyMuPDF>=1.23.0
+opencv-python>=4.8.0
+numpy>=1.24.0
+Pillow>=10.0.0
+
+# 可选依赖（用于高级功能）
+pdfplumber>=0.10.0  # 更强大的PDF解析
+pytesseract>=0.3.10  # OCR识别（需安装tesseract）
